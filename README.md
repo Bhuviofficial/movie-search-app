@@ -85,7 +85,7 @@ src/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/Bhuviofficial/movie-search-app
 cd movie-search-app
 ```
 
